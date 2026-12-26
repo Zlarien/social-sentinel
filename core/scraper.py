@@ -43,18 +43,8 @@ class SocialPost:
 class MockDataGenerator:
     """Generate realistic mock data for development/testing."""
 
-    MOCK_AUTHORS = [
-        ("Andrej Karpathy", "@karpathy"),
-        ("Jim Fan", "@DrJimFan"),
-        ("Andrew Ng", "@AndrewYNg"),
-        ("Swaroop CH", "@swaroopch"),
-        ("Elon Musk", "@elonmusk"),
-        ("Ethan Mollick", "@emorick"),
-        ("Lilian Weng", "@lilianweng"),
-        ("Clem Delangue", "@clem"),
-        ("Arav Srinivas", "@aravsrinivas"),
-        ("Amjad Masad", "@amasad"),
-    ]
+    # Invented accounts: the posts below are generated, no real person wrote them.
+    MOCK_AUTHORS = [(f"Demo Author {n}", f"@demo_author_{n}") for n in range(1, 11)]
 
     MOCK_HOOKS_TEMPLATES = [
         "I spent 100 hours building AI agents. Here's what nobody tells you:\n\n{detail}",
